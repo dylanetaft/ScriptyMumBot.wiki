@@ -28,7 +28,7 @@ Compile ScriptyMumBot
   * make
   * edit test.ini, configure connection for mumble
 
-##Using ScriptyMumBot - Godspeed, friend## 
+##Using ScriptyMumBot(Good Luck!)## 
   * ./bot launches bot, standalone it does nothing but provides a GRPC interface for scripts to add functionality
   * scripts/ScriptyMumBotMPDClient.py will, for example, allow you to queue youtube videos to play back over the bot.  
       * Requires Music Player Daemon and client - apt-get install mpd mpc ncmpc
