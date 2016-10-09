@@ -3,10 +3,10 @@ Warning, this is barely usable, but seems to be stable, and profilers show no me
 
 #Building#
 
-#MACOS Sierra#
+##MACOS Sierra##
 Makefile SHOULD work, this is my primary build machine. switch G++ to clang++ maybe.  You'll need to install the same prereqs as Ubuntu below.  Can pull gnutls and some others from homebrew.  protobuf and grpc install from git as described in the Ubuntu instructions.
 
-#Ubuntu#
+##Ubuntu##
 Tested on 16.04 LTS
 
 Install prereqs
