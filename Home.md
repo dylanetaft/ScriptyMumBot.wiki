@@ -23,14 +23,17 @@ Install prereqs
 * Python, tested with 2.7 and 3.4, 3.5 does not seem to work right with GRPC
   * Follow Python GRPC setup guide here http://www.grpc.io/docs/quickstart/python.html
 
-Compile and Install ScriptyMumBot
+Compile ScriptyMumBot
   * git clone https://github.com/dylanetaft/ScriptyMumBot.git
   * make
   * edit test.ini, configure connection for mumble
-  * ./bot launches bot
-  * scripts/ScriptyMumBotMPDClient.py will, for example, allow you to queue youtube videos to play back over the bot
+
+##Using ScriptyMumBot - Godspeed, friend## 
+  * ./bot launches bot, standalone it does nothing but provides a GRPC interface for scripts to add functionality
+  * scripts/ScriptyMumBotMPDClient.py will, for example, allow you to queue youtube videos to play back over the bot.  
       * Requires Music Player Daemon and client - apt-get install mpd mpc ncmpc
       * Launch mpd with provided config file under mpd subdirectory
+      * !help inside Mumble chan for a list of commands and uses
 
 
 #Caveats, To Do#
@@ -38,5 +41,4 @@ Compile and Install ScriptyMumBot
 * GRPC server Currently binds to 0.0.0.0.  The bot only has a say command and a query messages command over GRPC currently.  Switch the code to 127.0.0.1 or firewall if concerned.  Will be adding config options for it.
 * Mumble client does not do any checking on mumble server certificate, just establishes a TLS connection
 * Authentication or client cert support should probably be added to secure RPCs
-
 
