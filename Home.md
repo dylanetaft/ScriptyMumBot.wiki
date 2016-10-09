@@ -32,8 +32,9 @@ Compile ScriptyMumBot
   * ./bot launches bot, standalone it does nothing but provides a GRPC interface for scripts to add functionality
   * scripts/ScriptyMumBotMPDClient.py will, for example, allow you to queue youtube videos to play back over the bot.  
       * Requires Music Player Daemon and client - apt-get install mpd mpc ncmpc
+      * requires youtube-dl script, follow this https://rg3.github.io/youtube-dl/download.html
       * Launch mpd with provided config file under mpd subdirectory
-      * !help inside Mumble chan for a list of commands and uses
+      * !help inside Mumble chan for a list of commands and uses - currently !add, !vol, !list !help
 
 
 #Caveats, To Do#
@@ -41,4 +42,3 @@ Compile ScriptyMumBot
 * GRPC server Currently binds to 0.0.0.0.  The bot only has a say command and a query messages command over GRPC currently.  Switch the code to 127.0.0.1 or firewall if concerned.  Will be adding config options for it.
 * Mumble client does not do any checking on mumble server certificate, just establishes a TLS connection
 * Authentication or client cert support should probably be added to secure RPCs
-
