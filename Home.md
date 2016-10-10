@@ -36,9 +36,3 @@ Compile ScriptyMumBot
       * Launch mpd with provided config file under mpd subdirectory
       * !help inside Mumble chan for a list of commands and uses - currently !add, !vol, !list !help
 
-
-#Caveats, To Do#
-##Security##
-* GRPC server Currently binds to 0.0.0.0.  The bot only has a say command and a query messages command over GRPC currently.  Switch the code to 127.0.0.1 or firewall if concerned.  Will be adding config options for it.
-* Mumble client does not do any checking on mumble server certificate, just establishes a TLS connection
-* Authentication or client cert support should probably be added to secure RPCs
